@@ -1,0 +1,28 @@
+.todo-app__todo-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 720px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  gap: 10px;
+}
+
+.todo-app__input-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+}
+
+.todo-app__submit-button {
+  width: 510px;
+  height: 2rem;
+  background-color: #079db0;
+  color: #ffff;
+}
+
+.todo-app__input {
+  width: 470px;
+}

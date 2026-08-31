@@ -1,0 +1,43 @@
+.todo-app__wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.todo-app__heading {
+  background-color: #079db0;
+  color: #ffff;
+  text-align: center;
+  margin: 0.5rem;
+  padding: 1.5rem;
+  width: stretch;
+}
+
+.todo-app__filters {
+  display: flex;
+  width: 720px;
+  margin-top: 12px;
+  gap: 24px;
+}
+
+.todo-app__filter-button {
+  background-color: #079db0;
+  color: #ffff;
+  flex: 1;
+  height: 2rem;
+}
+
+.todo-app__filter-button--active {
+  opacity: 0.6;
+}
+
+ul {
+  width: 100%;
+  list-style: none;
+  padding: 10px;
+}
+
+li {
+  margin-bottom: 8px;
+}

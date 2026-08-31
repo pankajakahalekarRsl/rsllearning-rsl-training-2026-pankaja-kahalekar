@@ -1,0 +1,73 @@
+.todo-app__card {
+  box-sizing: border-box;
+  width: 720px;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  gap: 10px;
+}
+
+.todo-app__actions {
+  margin-left: auto;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.todo-app__card--completed {
+  background-color: rgb(246, 246, 246);
+}
+
+.todo-app__card--completed > span {
+  text-decoration: line-through;
+  color: #fb3030;
+}
+
+.todo-app__edit-input {
+  width: 300px;
+  height: 35px;
+  padding: 0 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.todo-app__edit-input:focus {
+  border-color: #646cff;
+}
+
+.todo-app__checkbox {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #999;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+}
+
+.todo-app__checkbox:checked {
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+
+.todo-app__checkbox:checked::after {
+  content: "✓";
+  position: absolute;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  left: 2px;
+  top: -1px;
+}
+
+.todo-app__checkbox:disabled {
+  opacity: 1;
+  cursor: not-allowed;
+}
